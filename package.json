@@ -1,0 +1,17 @@
+{
+  "name": "sessi-ui-theme",
+  "version": "1.0.0",
+  "description": "Shared SESSI design tokens, stylesheets and React UI components",
+  "type": "module",
+  "files": ["css", "components", "assets"],
+  "exports": {
+    ".": "./components/index.ts",
+    "./css/*": "./css/*",
+    "./assets/*": "./assets/*"
+  },
+  "peerDependencies": {
+    "react": ">=19",
+    "react-dom": ">=19",
+    "tailwindcss": "^4.0.0"
+  }
+}

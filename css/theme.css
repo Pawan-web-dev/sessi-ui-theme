@@ -1,0 +1,26 @@
+/*
+ * SESSI shared theme – Tailwind CSS v4. Import ONCE from your app's main stylesheet:
+ *     @import 'sessi-ui-theme/css/theme.css';
+ *     @source '../node_modules/sessi-ui-theme/components';   (so Tailwind sees classes used in the shared components)
+ *
+ * Tailwind preflight is deliberately NOT loaded: screens are pixel-matched to the approved design.
+ * Layer order (later wins): theme < base < components < utilities
+ */
+@layer theme, base, components, utilities;
+
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);
+@import './portal.css' layer(components);
+@import './workspace.css' layer(components);
+@import './loader.css' layer(components);
+@import './print.css';
+@import './tokens.css';
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+body {
+  background: #fff;
+}
